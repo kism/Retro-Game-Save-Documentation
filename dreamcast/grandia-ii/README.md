@@ -1,5 +1,7 @@
 # Grandia II
 
+[Save editing guide](steam-guide.md)
+
 ### Currency 
 
 All values are Little Endian 32 bit Unsigned Integer
