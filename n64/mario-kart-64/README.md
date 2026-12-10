@@ -1,4 +1,4 @@
-#Mario Kart 64
+# Mario Kart 64
 
 Save type: eeprom 512 bytes
 

@@ -16,13 +16,13 @@ Controller Pack
 
 ### Games
 
-[Super Mario 64](https://github.com/kism/Retro-Game-Save-Documentation/blob/master/Nintendo%2064/Mario%20Kart%2064.md)
+[Super Mario 64](n64/super-mario-64/)
 
-[Mario Party 2](https://github.com/kism/Retro-Game-Save-Documentation/blob/master/Nintendo%2064/Mario%20Party%202.md)
+[Mario Party 2](n64/mario-party-2/)
 
-[Mario Kart 64](https://github.com/kism/Retro-Game-Save-Documentation/blob/master/Nintendo%2064/Super%20Mario%2064.md)
+[Mario Kart 64](n64/mario-kart-64/)
 
-[Banjo-Kazooie](https://github.com/kism/Retro-Game-Save-Documentation/blob/master/Nintendo%2064/Banjo-Kazooie.md)
+[Banjo-Kazooie](n64/banjo-kazooie/)
 
 # Sega Dreamcast
 
@@ -34,4 +34,10 @@ VMU
 
 ### Games
 
-[Grandia II](https://github.com/kism/Retro-Game-Save-Documentation/blob/master/Dreamcast/Grandia%20II.md)
+[Grandia II](dreamcast/grandia-ii/)
+
+# Nintendo 3DS
+
+### Games
+
+[Theatrhythm Final Fantasy: Curtain Call](3ds/tffcc/) (Hex Workshop bookmarks only)

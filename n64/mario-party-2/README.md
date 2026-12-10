@@ -1,4 +1,4 @@
-#Mario Party 2
+# Mario Party 2
 
 Save type: eeprom 512 bytes
 

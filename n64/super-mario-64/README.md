@@ -1,4 +1,4 @@
-#Super Mario 64
+# Super Mario 64
 
 Save type: eeprom 512 bytes
 

@@ -1,6 +1,6 @@
 # Grandia II
 
-###Currency 
+### Currency 
 
 All values are Little Endian 32 bit Unsigned Integer
 
@@ -10,7 +10,7 @@ All values are Little Endian 32 bit Unsigned Integer
 | Special Coins | 2C4 - 2C7 |
 | Magic Coins   | 2C8 - 2CB |
 
-###Inventory
+### Inventory
 
 All values are 8 bit Unsigned Integer
 
@@ -135,7 +135,7 @@ All values are 8 bit Unsigned Integer
 | Fairy Egg   | D79    |
 | Dragon Egg  | D7A    |
 
-###Character Experience
+### Character Experience
 
 All values are Little Endian 32 bit Unsigned Integer
 
@@ -148,7 +148,7 @@ All values are Little Endian 32 bit Unsigned Integer
 | Mareg     | 538 - 53B   | 53C - 53F     |
 | Tio       | 3CC - 4CF   | 4D0 - 4D3     |
 
-###Savegame Metadata
+### Savegame Metadata
 
 | Item            | Range     | Data Type                             |
 |-----------------|-----------|---------------------------------------|

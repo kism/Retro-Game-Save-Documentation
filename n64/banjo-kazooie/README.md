@@ -1,8 +1,8 @@
 # Banjo-Kazooie
 
-[My save file archive](https://github.com/kism/Retro-Game-Save-Documentation/tree/master/Nintendo%2064/Working/Banjo-Kazooie)
+[My save file archive](saves/)
 
-[Hex Workshop Bookmarks](https://github.com/kism/Retro-Game-Save-Documentation/tree/master/Nintendo%2064/Hex%20Workshop%20Bookmarks)
+[Hex Workshop Bookmarks](bookmarks/)
 
 ### Save layout
 
