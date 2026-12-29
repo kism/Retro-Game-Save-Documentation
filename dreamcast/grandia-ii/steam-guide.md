@@ -1,6 +1,6 @@
 # Grandia II Save Editing Guide
 
-*Transposed from my [Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=565784557).*
+*Transposed from my original [Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=565784557). which is now for my save editor.* 
 
 ## Intro
 
